@@ -1,3 +1,8 @@
 # hello-world
-此仓库用于练习 GitHub 流程
-我是来自中国的一名应届毕业生找不到工作闲暇时间用来学习GitHut
+Create a starred repositories page for my software project. Add:
+- events.json with sample data for a few starred repositories
+- style.css to style a simple list
+- script.js to fetch events.json and render the list
+- an update to index.html that links style.css and script.js
+
+Use the code written in https://docs.github.com/get-started/start-your-journey/creating-and-changing-your-code.
